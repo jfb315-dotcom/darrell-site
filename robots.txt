@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://darrell.hmsloan.com/sitemap.xml
